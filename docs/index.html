@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0f1116">
+<title>リファレンス帳</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <button id="back" class="ic" aria-label="戻る" hidden>‹</button>
+  <h1 id="ttl">リファレンス帳</h1>
+  <button id="likesBtn" class="ic" aria-label="いいね一覧">♥</button>
+</header>
+<div id="tools">
+  <input id="q" type="search" placeholder="タイトル・タグで探す（例：アークナイツ 回復）" autocomplete="off">
+  <select id="jump" aria-label="見出しへ移動" hidden></select>
+</div>
+<main id="view"><p class="msg">読み込み中…</p></main>
+<div id="bar">
+  <label><input type="checkbox" id="auto" checked> 自動再生</label>
+  <button id="mute" class="pill">音なし</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
